@@ -1,0 +1,399 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+:root{
+    --white:#fff;
+    --black:#000;
+    --red:#CE4A3D;
+    --deepblue:#282F44;
+    --gray:#626262;
+}
+
+.container{
+      max-width:1167px;
+      width:100%;
+      margin:0 auto;
+      padding:0 15px;
+}
+
+
+.navbar-nav li a{
+       color:var(--white);
+}
+
+.navbar-nav li a:hover{
+         color:navy;
+}
+
+.navbar-nav li a{
+          font-size: 16px;
+}
+
+header{
+      z-index: 1000;
+     width: 100%; 
+     position: absolute;
+}
+
+header .navbar{
+       display: flex;
+       justify-content: center;
+       align-items: center;
+}
+
+.logo a{
+     display: block;
+     max-width: 172px;
+}
+
+.banner{
+      background: url('images/banner.png');
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      max-width: 100%;
+      min-height: 890px;
+}
+
+.banner h1{
+        font-size: 60px;
+}
+
+.banner h4, .banner h5{
+       font-size: 18px;
+}
+
+
+a{
+  text-decoration: none;
+}
+
+
+.navbtn .cmn-btn{
+         display: inline-block;
+         padding:5px 20px;
+         border:1px solid var(--white);
+         color:var(--white);
+         border-radius: 30px;
+         text-decoration: none;
+}
+
+.navbtn .cmn-btn:hover{
+        background:navy;
+}
+
+/* banner */
+
+.bannerbtn .cmn-btn{
+        display: inline-block;
+        padding:5px 20px;
+        border-radius: 20px;
+        background: var(--red);
+        color:var(--white);
+        text-decoration: none;
+        letter-spacing: 2px;
+}
+
+.bannerbtn .cmn-btn:hover{
+           background: navy;
+}
+
+/* build */
+
+.room img{
+        max-width:100%;
+        min-height: 420px;
+        
+}
+
+.buildbtn .cmn-btn{
+         display: inline-block;
+         padding:5px 20px;
+         background: var(--deepblue);
+         color:var(--white);
+         text-decoration: none;
+         border-radius: 20px;
+}
+
+.buildbtn .cmn-btn:hover{
+          background: #CE4A3D;
+}
+
+.build h4{
+       color:var(--red);
+}
+
+.ourbtn .cmn-btn{
+         display: inline-block;
+         text-decoration: none;
+         background: var(--deepblue);
+         color:var(--white);
+         padding:5px 20px;
+         border-radius: 20px;
+}
+
+.ourbtn .cmn-btn:hover{
+         background: #CE4A3D;
+}
+
+.our h4{
+       font-size: 16px;
+       color:var(--red);
+}
+
+.maxcontainer{
+        max-width: 1730px;
+        width:100%;
+        margin:0 auto;
+        padding:0 15px;
+}
+
+.blogcard{
+       position: relative;
+       background: url('images/dinninglamp\ image.png')no-repeat;
+       background-position: center;
+       background-size: cover;
+       max-width: 100%;
+       min-height: 600px;
+       /* display: flex;
+       justify-content: flex-start;
+       align-items: end; */
+}
+
+
+.arrowsign, .arrowsign1{
+      position: absolute;
+      right:5%;
+      bottom:5%;
+}
+
+.housecard{
+       position: relative;
+       background: url('images/house\ image.png')no-repeat;
+       background-position: center;
+       background-size: cover;
+       max-width: 100%;
+       min-height: 600px;
+     
+}
+
+.arrowsign i{
+         background: var(--white);
+         color:var(--deepblue);
+         font-size: 22px;
+         border-radius: 50px;
+         padding:6px;
+}
+
+.arrowsign1 i{
+         background: var(--red);
+         font-size: 22px;
+         padding:7px;
+         border-radius: 50px;
+}
+
+.magigyingcard{
+         position: relative;
+         background: url('images/magnifying\ glass.png')no-repeat;
+         background-position: center;
+         background-size: cover;
+         max-width: 100%;
+         min-height: 600px;
+}
+
+/* read */
+
+.read .cmn-btn{
+       display: inline-block;
+       padding:6px 20px;
+       background: var(--deepblue);
+       color:var(--white);
+       border-radius: 20px;
+}
+
+
+.read .cmn-btn:hover{
+        background: #CE4A3D;
+}
+.blogs h5{
+       color:var(--red);
+}
+
+.blogs h4{
+       color:var(--gray);
+}
+
+/* blogs */
+
+.benefits{
+       position: relative;
+       background: url('images/columnimage.png')no-repeat;
+       background-position: center;
+       background-size: cover;
+       max-width: 100%;
+       min-height: 353px;
+}
+
+.benefits img, .benefitss img{
+        position: absolute;
+        left:4px;
+        bottom:20%;
+}
+
+.bluewindow img{
+       position: absolute;
+       left:4px;
+       bottom:20%;
+}
+
+.benefitss{
+        position: relative;
+        background: url('images/column1image.png')no-repeat;
+        background-position: center;
+        background-size: cover;
+        max-width: 100%;
+        min-height: 353px;
+}
+
+.bluewindow{
+        position: relative;
+        background: url('images/bluewindow\ door\ image.png')no-repeat;
+        background-position: center;
+        background-size: cover;
+        max-width: 100%;
+        min-height: 353px;
+}
+
+.bluewindow h3, .benefits h3, .benefitss h3{
+         font-size: 20px;
+}
+
+.swiper-button-next{
+           position: relative;
+}
+
+.swiper-button-next::after{
+          position: absolute;
+          content: '';
+           background: var(--white);
+          color:var(--deepblue);
+          padding:10px 20px;
+          border-radius: 50px;
+          right:1px;
+}
+
+.swiper-button-prev{
+         position: relative;
+}
+
+.swiper-button-prev::after{
+           position: absolute;
+           content: '';
+           background: var(--white);
+           color:var(--deepblue);
+           padding:10px 20px;
+           border-radius: 50px;
+           left:1px;
+}
+
+/* footer */
+
+.footer{
+       background: var(--deepblue);
+}
+
+.links i{
+       color:var(--white);
+       /* border-radius: 1px solid var(--white); */
+
+}
+
+.links i:hover{
+         color:var(--white);
+}
+
+.links li a:hover{
+         background:var(--red);
+}
+
+
+
+/* .quicklinks li a:hover{
+           color: var(--red);
+} */
+
+.quicklinks .quick{
+           font-size: 20px;
+           color:var(--white);
+}
+
+
+/* mediaquery */
+
+@media(max-width:575px){
+          .banner h1{
+                 font-size: 40px;
+          }
+
+          .room img{
+                 max-width: 100%;
+                 width: 600px;
+                 min-height: 500px;
+          }
+
+
+          /* our services */
+
+          .arrowsign, .arrowsign1{
+                     display: none;
+          }
+}
+
+/* 768 */
+
+@media(max-width:768px){
+             .room img{
+                 max-width: 100%;
+                 /* width: 800px; */
+                 min-height: 600px;
+          }    
+}
+
+@media(max-width:991px){
+             .room img{
+                 max-width: 100%;
+                 width: 950px;
+                 min-height: 600px;
+             }
+
+             /* build */
+
+             .build{
+                   text-align: center;
+             }
+
+             /* nav */
+
+             .nav-item{
+                    background: rgba(26, 25, 25, 0.8);
+                    width:200px;
+                    text-align: center;
+             }
+       }
+
+@media(max-width:1199px){
+             .nav-item{
+               background: rgba(22, 21, 21, 0.685);
+               width:200px;
+               text-align: center;
+             }
+}
+
+@media(max-width:345px){
+           .customer{
+                 font-size: 14px;
+           }
+}
